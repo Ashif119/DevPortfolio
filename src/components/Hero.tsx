@@ -39,7 +39,7 @@ export default function Hero() {
             className="text-lg md:text-xl text-slate-400 max-w-lg"
           >
             I build scalable mobile apps using Kotlin, Jetpack Compose and Flutter.
-3+ years of experience building production Android apps and modern mobile architectures.
+4+ years of experience building production Android apps and modern mobile architectures.
 Currently sharing my developer journey and building apps in public.
           </motion.p>
           
