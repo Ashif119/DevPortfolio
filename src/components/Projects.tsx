@@ -5,18 +5,28 @@ const projects = [
   {
     title: 'Wow Fashions',
     description: 'E-commerce Flutter app for fashion retail with product browsing, cart functionality, and order management. Built with GetX state management and integrates Tabby/Tamara for flexible payment options. Features responsive design and smooth animations for an engaging shopping experience.',
-    image: 'https://picsum.photos/seed/wowfashions/800/600',
+    screenshots: [
+      'https://play-lh.googleusercontent.com/dNYUxgRSYXx2SFurryOWmDvckE4GSpk0grY-h9Ktm584uHEnS70Oz_ieOOsM2brDd1nTI6tekC2olDF3KLMf=h600',
+      'https://play-lh.googleusercontent.com/xi6VL_82-7M26HZ15QMC1Pyw9BbPzLOv29i0FTlalGEJWGDLuX7nMnTucUceO7LSp7cpuWdGF-YXjuRQx6kqXac=h600',
+      'https://play-lh.googleusercontent.com/KeC-JXrOm2Gk5LR_OwSUFgwY3Ki6qZmUGaeqb43PGddrucJZ0mb1oHi8jueHsY3LUlqTEPFQsMY5ZbCu53dAQA=h600',
+    ],
     tech: ['Flutter', 'GetX', 'Dart', 'Tabby', 'Tamara'],
     github: 'https://github.com/Ashif119/WowFashions',
-    live: '#',
+    live: 'https://play.google.com/store/apps/details?id=com.wow.fashion',
+    liveLabel: 'Play Store',
   },
   {
     title: 'Bubble Pay',
     description: 'Android fintech app for digital payments and wallet management. Built with Kotlin, Jetpack Compose, and Firebase. Supports multiple payment gateways and provides secure transaction tracking with real-time balance updates.',
-    image: 'https://picsum.photos/seed/bubblepay/800/600',
+    screenshots: [
+      'https://play-lh.googleusercontent.com/jb8koK6dL43L7CbUJji4YDYOB-gnosqBU19dJMoF8tHGkPlE7erAKa6BeAGXvuPaSPEcHTi1wzWLPvcGaopX=h600',
+      'https://play-lh.googleusercontent.com/f2nWO7jSY3lLtXOyjyH6TqylVTPRk5Pkij65iZJNsonVMpvODyGozNAKMPEPYSbALbFCD2tPrpdNKg1b-bjPZg=h600',
+      'https://play-lh.googleusercontent.com/i18ps4iNOtqTSlM--Im7s93F1nlwdwcX6j0AeStJrlGOKYpC0J9DV-sSua1FGvOi51Sdf4ySw3Zd3d2vN8hILQ=h600',
+    ],
     tech: ['Kotlin', 'Jetpack Compose', 'Firebase', 'Retrofit'],
     github: 'https://github.com/Ashif119/BubblePay',
-    live: '#',
+    live: 'https://play.google.com/store/apps/details?id=com.solution.bubleid.in',
+    liveLabel: 'Play Store',
   },
   {
     title: 'We Save More',
@@ -70,12 +80,26 @@ export default function Projects() {
             >
               <div className="relative h-64 overflow-hidden">
                 <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-500 z-10" />
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
-                  referrerPolicy="no-referrer"
-                />
+                {project.screenshots ? (
+                  <div className="h-full flex items-center justify-center gap-3 p-3 bg-slate-900 transform group-hover:scale-105 transition-transform duration-700">
+                    {project.screenshots.map((src, i) => (
+                      <img
+                        key={src}
+                        src={src}
+                        alt={`${project.title} screenshot ${i + 1}`}
+                        className="h-full min-w-0 object-contain rounded-lg"
+                        referrerPolicy="no-referrer"
+                      />
+                    ))}
+                  </div>
+                ) : (
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
+                    referrerPolicy="no-referrer"
+                  />
+                )}
               </div>
 
               <div className="p-8 flex-1 flex flex-col">
@@ -97,7 +121,7 @@ export default function Projects() {
                     <Github size={18} /> Code
                   </a>
                   <a href={project.live} className="flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors">
-                    <ExternalLink size={18} /> Live Demo
+                    <ExternalLink size={18} /> {project.liveLabel ?? 'Live Demo'}
                   </a>
                 </div>
               </div>
