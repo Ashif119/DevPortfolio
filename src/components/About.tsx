@@ -5,6 +5,15 @@ const skills = [
   { name: 'Kotlin', level: 85 },
   { name: 'Jetpack Compose', level: 80 },
   { name: 'Flutter', level: 75 },
+  { name: 'XML UI', level: 70 },
+  { name: 'MVVM', level: 80 },
+  { name: 'Clean Architecture', level: 75 },
+  { name: 'Coroutines', level: 80 },
+  { name: 'REST API integration', level: 80 },
+  { name: 'Payment gateway integration', level: 75 },
+  { name: 'Code review', level: 70 },
+  { name: 'CI-ready release workflows', level: 70 },
+  { name: 'Android Reverse Engineering', level: 60 },
 ];
 
 export default function About() {
@@ -29,7 +38,7 @@ export default function About() {
             className="space-y-6 text-lg text-slate-400"
           >
             <p>
-  Hello! I'm <b>Ashif Kadri</b>, an Android Developer with 3+ years of experience
+  Hello! I'm <b>Ashif Ayub Quadari</b>, an Android Developer with 4+ years of experience
   building scalable, production-grade mobile applications for fintech and
   enterprise clients.
 </p>
@@ -39,7 +48,9 @@ export default function About() {
   (MVVM, Clean Architecture) — with hands-on experience shipping apps that
   handle real-money transactions, offline-first sync, and complex state
   management. I'm also expanding into Flutter for cross-platform development
-  and Android reverse engineering as a specialized parallel skill.
+  and Android reverse engineering (JADX, apktool, Frida) as a specialized
+  parallel skill. Currently learning advanced reverse engineering techniques
+  for static and dynamic analysis of Android applications.
 </p>
 
 <p>

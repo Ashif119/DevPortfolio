@@ -28,7 +28,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-5xl md:text-7xl font-display font-bold leading-tight"
           >
-            Hi, I'm <span className="text-primary neon-text">Ashif</span><br />
+            Hi, I'm <span className="text-primary neon-text">Ashif Ayub Quadari</span><br />
             Android Developer.
           </motion.h1>
           

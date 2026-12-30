@@ -3,8 +3,6 @@ import { motion } from 'motion/react';
 const technologies = [
   { name: 'Android', icon: '🤖', color: 'text-green-500' },
   { name: 'Kotlin', icon: '🟣', color: 'text-purple-500' },
-  { name: 'Flutter', icon: '🦋', color: 'text-sky-400' },
-  { name: 'Dart', icon: '🎯', color: 'text-blue-500' },
   { name: 'Jetpack Compose', icon: '🧩', color: 'text-indigo-400' },
   { name: 'XML UI', icon: '📄', color: 'text-orange-400' },
   { name: 'MVVM', icon: '🏗️', color: 'text-yellow-500' },
@@ -13,6 +11,7 @@ const technologies = [
   { name: 'Firebase', icon: '🔥', color: 'text-orange-500' },
   { name: 'REST API', icon: '🌐', color: 'text-blue-400' },
   { name: 'Git', icon: '🔀', color: 'text-red-500' },
+  { name: 'Android Reverse Engineering', icon: '🔧', color: 'text-gray-500' },
 ];
 
 export default function TechStack() {

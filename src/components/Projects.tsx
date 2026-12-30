@@ -2,36 +2,44 @@ import { motion } from 'motion/react';
 import { ExternalLink, Github } from 'lucide-react';
 
 const projects = [
- {
+  {
+    title: 'Wow Fashions',
+    description: 'E-commerce Flutter app for fashion retail with product browsing, cart functionality, and order management. Built with GetX state management and integrates Tabby/Tamara for flexible payment options. Features responsive design and smooth animations for an engaging shopping experience.',
+    image: 'https://picsum.photos/seed/wowfashions/800/600',
+    tech: ['Flutter', 'GetX', 'Dart', 'Tabby', 'Tamara'],
+    github: 'https://github.com/Ashif119/WowFashions',
+    live: '#',
+  },
+  {
+    title: 'Bubble Pay',
+    description: 'Android fintech app for digital payments and wallet management. Built with Kotlin, Jetpack Compose, and Firebase. Supports multiple payment gateways and provides secure transaction tracking with real-time balance updates.',
+    image: 'https://picsum.photos/seed/bubblepay/800/600',
+    tech: ['Kotlin', 'Jetpack Compose', 'Firebase', 'Retrofit'],
+    github: 'https://github.com/Ashif119/BubblePay',
+    live: '#',
+  },
+  {
+    title: 'We Save More',
+    description: 'Android recharge and bill payment app built with Kotlin and Dagger-Hilt. Supports mobile recharge, DTH, and utility bill payments. Features clean architecture with repository pattern and offline-first storage for reliable access under poor connectivity.',
+    image: 'https://picsum.photos/seed/wesavemore/800/600',
+    tech: ['Kotlin', 'Dagger-Hilt', 'Room', 'Coroutines'],
+    github: 'https://github.com/Ashif119/WeSaveMore',
+    live: '#',
+  },
+  {
+    title: 'AI-C Crypto App',
+    description: 'Android crypto portfolio tracker built with Kotlin, Jetpack Compose, and Firebase. Provides real-time price tracking, price alerts, and portfolio performance analytics. Integrates with multiple exchanges via REST API.',
+    image: 'https://picsum.photos/seed/ai-crypto/800/600',
+    tech: ['Kotlin', 'Jetpack Compose', 'Firebase', 'Retrofit'],
+    github: 'https://github.com/Ashif119/AICryptoApp',
+    live: '#',
+  },
+  {
     title: 'ModernQRScanner',
     description: 'A production-quality QR & Barcode Scanner built with Jetpack Compose, Clean Architecture, and CameraX + ML Kit for real-time detection. Uses a throttled ImageAnalysis pipeline to prevent frame backlog and maintain smooth scanning performance, with Room-backed scan history following a single-source-of-truth pattern.',
     image: 'https://picsum.photos/seed/qrscanner/800/600',
     tech: ['Kotlin', 'Jetpack Compose', 'CameraX', 'ML Kit', 'Hilt', 'Room'],
     github: 'https://github.com/Ashif119/ModernQRScanner',
-    live: '#',
-  },
-  {
-    title: 'B2C Fintech App',
-    description: 'A production Flutter fintech app handling wallet recharges, payment flows, and transaction history with Clean Architecture and GetX. Solved a critical WindowLeaked crash caused by Retrofit callbacks firing after Activity destruction, and integrated a MATM SDK requiring careful handling of async result parsing and backend status sync.',
-    image: 'https://picsum.photos/seed/fintech/800/600',
-    tech: ['Flutter', 'Dart', 'GetX', 'Dio', 'Hive'],
-    github: 'https://github.com/Ashif119/B2CFintechFlutter',
-    live: '#',
-  },
-  {
-    title: 'TradeBook',
-    description: 'A wholesale business management app for Indian traders, built with GetX MVC architecture and offline-first Hive storage. Handles Indian number formatting (lakhs/crores), GST billing, and inventory tracking with a repository pattern designed for reliable sync under intermittent connectivity.',
-    image: 'https://picsum.photos/seed/tradebook/800/600',
-    tech: ['Flutter', 'GetX', 'Hive', 'Dio', 'Clean Architecture'],
-    github: '#',
-    live: '#',
-  },
-  {
-    title: 'HafSales ERP',
-    description: 'A mobile ERP solution for wholesale and distribution businesses with product listing, order management, and sales tracking, built on MVVM with Kotlin. Diagnosed and fixed a persistent 500 error on the order-creation API by identifying a missing timezone offset in date payloads — a subtle bug that only surfaced under specific server conditions.',
-    image: 'https://picsum.photos/seed/hafsales/800/600',
-    tech: ['Android', 'Kotlin', 'MVVM', 'Retrofit', 'Room'],
-    github: '#',
     live: '#',
   }
 ];
@@ -62,20 +70,20 @@ export default function Projects() {
             >
               <div className="relative h-64 overflow-hidden">
                 <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors duration-500 z-10" />
-                <img 
-                  src={project.image} 
-                  alt={project.title} 
+                <img
+                  src={project.image}
+                  alt={project.title}
                   className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
                   referrerPolicy="no-referrer"
                 />
               </div>
-              
+
               <div className="p-8 flex-1 flex flex-col">
                 <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors">{project.title}</h3>
                 <p className="text-slate-400 mb-6 flex-1">
                   {project.description}
                 </p>
-                
+
                 <div className="flex flex-wrap gap-2 mb-8">
                   {project.tech.map(t => (
                     <span key={t} className="text-xs font-mono px-3 py-1 bg-slate-800 rounded-full text-primary">
@@ -83,7 +91,7 @@ export default function Projects() {
                     </span>
                   ))}
                 </div>
-                
+
                 <div className="flex items-center gap-4 mt-auto">
                   <a href={project.github} className="flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors">
                     <Github size={18} /> Code
